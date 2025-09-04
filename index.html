@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shahid Siddiq News</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #222;
+    }
+
+    /* Header */
+    header {
+      background: #0a1f44;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li {
+      display: inline;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    /* News Section */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+
+    .news-title {
+      font-size: 28px;
+      color: #0a1f44;
+      margin-bottom: 15px;
+    }
+
+    .news-content {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* Latest News */
+    .latest-news {
+      margin: 40px auto;
+      max-width: 1000px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+
+    .latest-news img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .latest-news h2 {
+      font-size: 26px;
+      color: #0a1f44;
+      margin-bottom: 10px;
+    }
+
+    .latest-news p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      padding: 50px 20px;
+      text-align: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="Screenshot 2025-08-23 21.15.34_11zon.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Latest</a></li>
+        <li><a href="#">Pakistani</a></li>
+        <li><a href="#">Business</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Weather</a></li>
+        <li><a href="#">World</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Shahid Siddiq</h1>
+  </section>
+
+  <!-- Main News Article -->
+  <section class="container">
+    <h2 class="news-title">UK Factories in Trouble! 📉</h2>
+    <p class="news-content">
+      A recent report by the Confederation of British Industry (CBI) highlights a sharp decline in orders for UK factories, signaling tough times ahead. 
+      Many manufacturers are struggling to maintain operations as demand weakens both domestically and internationally. Experts warn that if corrective 
+      measures are not taken, the future of Britain’s industrial sector could be at serious risk.
+    </p>
+    <p class="news-content">
+      Analysts believe that a mix of inflation, reduced exports, and supply chain disruptions are the major causes of this downturn. While the government 
+      promises relief measures, many industry leaders fear these steps may be too little, too late.
+    </p>
+  </section>
+
+  <!-- Latest News -->
+  <section class="latest-news">
+    <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&w=1600&q=80" alt="Latest News">
+    <h2>Latest: Global Stock Markets Rebound After Weeks of Losses</h2>
+    <p>
+      After weeks of turbulence, global stock markets witnessed a strong rebound as investor confidence returned. Analysts credit the recovery to positive 
+      earnings reports and fresh government stimulus measures. Major indices in the US, Europe, and Asia posted their biggest gains in months, signaling a 
+      temporary relief for worried investors. Experts, however, caution that volatility may persist as inflation concerns and geopolitical tensions remain. 
+      Investors are advised to stay cautious despite the positive trend.
+    </p>
+  </section>
+  <!-- Latest News (Multiple Articles) -->
+  <section class="latest-news">
+    <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&w=1600&q=80" alt="Latest News">
+    <h2>Latest: Global Stock Markets Rebound After Weeks of Losses</h2>
+    <p>
+      After weeks of turbulence, global stock markets witnessed a strong rebound as investor confidence returned. Analysts credit the recovery to positive 
+      earnings reports and fresh government stimulus measures. Major indices in the US, Europe, and Asia posted their biggest gains in months, signaling a 
+      temporary relief for worried investors.
+    </p>
+  </section>
+
+   <!-- Pakistan News -->
+  <section class="latest-news">
+    <img src="https://media.istockphoto.com/id/1443758339/photo/karachi-landscape.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=CQ31a63bM0-Q95ITse2v3-ZVfC2DTOrFRXgmJWr6UJM="  alt="Pakistan News">
+    <h2>Pakistan: Heavy Rains Cause Urban Flooding in Karachi</h2>
+    <p>
+      Karachi witnessed record-breaking rainfall this week, causing severe urban flooding in many areas. Roads turned into rivers, 
+      while thousands of people faced power outages. Rescue teams are working round the clock to assist affected families.
+    </p>
+  </section>
+
+  <!-- Weather News -->
+  <section class="latest-news">
+    <img src="https://cdn.pixabay.com/photo/2023/07/23/17/30/ai-generated-8145522_1280.jpg"  alt="Weather News">
+    <h2>Weather Update: Heatwave Grips South Asia</h2>
+    <p>
+      A powerful heatwave has struck South Asia, with temperatures soaring above 45°C in many regions. Health experts advise citizens 
+      to stay hydrated and avoid unnecessary outdoor activities. Authorities fear power shortages due to high electricity demand.
+    </p>
+  </section>
+
+  <!-- India News -->
+  <section class="latest-news">
+    <img src="https://cdn.pixabay.com/photo/2022/05/06/00/53/blockchain-7177284_1280.jpg" alt="India News">
+    <h2>India: Tech Industry Booms with New Startups</h2>
+    <p>
+      India’s tech ecosystem is witnessing rapid growth as new startups emerge across sectors. Investors are showing keen interest in 
+      artificial intelligence, fintech, and e-commerce platforms. Analysts believe India could become a global hub for innovation in the next decade.
+    </p>
+  </section>
+
+
+  <!-- America News -->
+  <section class="latest-news">
+    <img src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?auto=format&fit=crop&w=1600&q=80" alt="America News">
+    <h2>USA: Presidential Elections Heat Up</h2>
+    <p>
+      The upcoming US presidential elections are drawing global attention. Campaigns are in full swing as candidates focus on 
+      the economy, healthcare, and foreign policy. Experts predict one of the most closely contested elections in recent history.
+    </p>
+  </section>
+
+  <!-- World News -->
+  <section class="latest-news">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80" alt="World News">
+    <h2>World: Climate Change Summit Begins in Paris</h2>
+    <p>
+      Leaders from over 100 countries have gathered in Paris for the Climate Change Summit. Discussions focus on reducing 
+      greenhouse gas emissions, renewable energy, and global cooperation. Activists are calling for urgent action to save the planet.
+    </p>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Shahid Siddiq News | Trusted News & Insights</p>
+    <p>Bringing you the latest from Pakistan and around the World</p>
+  </footer>
+
+</body>
+</html>
